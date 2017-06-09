@@ -4,7 +4,7 @@ Spring Boot
 * Spring is a very popular Java-based framework for building web and enterprise applications. Unlike many other frameworks, which focus on only one area, Spring framework provides a wide verity of features addressing the modern business needs via its portfolio projects.
 * Spring framework provides flexibility to configure beans in multiple ways such as XML, Annotations, and JavaConfig. With the number of features increased the complexity also gets increased and configuring Spring applications becomes tedious and error-prone.
 
-* The Spring team created SpringBoot to address the complexity of configuration.
+* The Spring team(Pivotol) created SpringBoot to address the complexity of configuration.
 
 Overview of Spring Framework
 ***
